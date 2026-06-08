@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora-web</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="calculadora">
+      <input type="text" id="visor" />
+      <div class="botoes">
+        <button onclick="limpar()">C</button>
+        <button onclick="apagar()">⌫</button>
+        <button onclick="definirOperacao('%')">%</button>
+        <button onclick="definirOperacao('/')">/</button>
+
+        <button onclick="mostrarNumero('7')">7</button>
+        <button onclick="mostrarNumero('8')">8</button>
+        <button onclick="mostrarNumero('9')">9</button>
+        <button onclick="definirOperacao('*')">*</button>
+
+        <button onclick="mostrarNumero('4')">4</button>
+        <button onclick="mostrarNumero('5')">5</button>
+        <button onclick="mostrarNumero('6')">6</button>
+        <button onclick="definirOperacao('-')">-</button>
+
+        <button onclick="mostrarNumero('1')">1</button>
+        <button onclick="mostrarNumero('2')">2</button>
+        <button onclick="mostrarNumero('3')">3</button>
+        <button onclick="definirOperacao('+')">+</button>
+
+        <button onclick="mostrarNumero('0')">0</button>
+        <button onclick="mostrarNumero('.')">.</button>
+        <button class="igual" onclick="calcular()">=</button>
+      </div>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>
